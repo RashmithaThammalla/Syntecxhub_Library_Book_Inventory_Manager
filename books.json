@@ -1,0 +1,14 @@
+[
+    {
+        "book_id": "05",
+        "title": "harry potter",
+        "author": "j.k",
+        "issued": false
+    },
+    {
+        "book_id": "06",
+        "title": "can we be strangers again",
+        "author": "yashuuu",
+        "issued": false
+    }
+]
